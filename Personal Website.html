@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+/* HEADER AND FOOTER */
+header, footer {
+  background: #0066cc;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  border-radius: 25px;
+}
+
+header img {
+  width: 200px;
+  height: 250px;
+}
+
+/* TOP NAVIGATION */
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: yellow;
+}
+
+li {
+  float: left;
+}
+
+li a, .dropbtn {
+  display: inline-block;
+  color: red;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+li a:hover, .dropdown:hover .dropbtn {
+  background-color: lightgreen;
+}
+
+/* DROPDOWN MENU */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: yellow;
+  min-width: 250px;
+  z-index: 1;
+}
+
+.dropdown-content a {
+  color: red;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  text-align: left;
+}
+
+.dropdown-content a:hover {
+  background-color: lightgreen;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* CONTAINER */
+.container {
+  display: flex;
+  align-items: stretch;
+  min-height: 400px;
+  background: white;
+}
+
+/* SIDEBAR */
+nav.sidebar {
+  width: 200px;
+  background: #e6e6e6;
+  padding: 20px;
+  box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+}
+
+nav.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+nav.sidebar li {
+  float: none;
+  margin-bottom: 12px;
+}
+
+nav.sidebar a {
+  display: block;
+  padding: 12px;
+  text-decoration: none;
+  color: red;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+nav.sidebar a:hover {
+  background-color: lightgreen;
+}
+
+/* MAIN CONTENT */
+main#content {
+  flex: 1;
+  padding: 20px;
+  background: #f8f8f8;
+  overflow-y: auto;
+}
+
+/* FOOTER */
+footer {
+  margin-top: 0;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+  <img src="tan.jpg">
+  <h2>Santino A. Gumpal</h2>
+  <h2>SDIHS</h2>
+  <h4>Santo Domingo Integrated High School</h4>
+  <p>Batang Santo likas na mabait, matalino, at aktibo!</p>
+</header>
+
+<!-- TOP NAVIGATION -->
+<ul>
+
+  <li>
+    <a href="https://depedsantarosa.ph/">Home</a>
+  </li>
+
+  <li class="dropdown">
+    <a href="javascript:void(0)" class="dropbtn"
+       onclick="loadContent('term1')">Visual Art</a>
+
+    <div class="dropdown-content">
+      <a href="javascript:void(0)" onclick="loadContent('term1')">
+        Term 1 - Activities:Visual Arts
+      </a>
+    </div>
+  </li>
+
+  <li class="dropdown">
+    <a href="javascript:void(0)" class="dropbtn">Term 2</a>
+<div class="dropdown-content">
+<a href="http://127.0.0.1:14442/main/0/storage/emulated/0/Activity%201%20-%20Elements.html">Activity 1 - Working with Elements</a>
+<a href="http://127.0.0.1:14442/main/0/storage/emulated/0/Activity%202%20-%20Attributes.html">Activity 2 - Working with Attributes</a>
+<a href="http://127.0.0.1:14442/main/0/storage/emulated/0/Activity%203%20-%20Image.html">Activity 3 - Images</a>
+<a href="http://127.0.0.1:14442/main/0/storage/emulated/0/Activity%203%20-%20Pictures.html">Activity 3 - Pictures</a>
+<a href="http://127.0.0.1:14442/main/0/storage/emulated/0/Activity%204%20-%20Borders.html">Activity 4 - Borders</a>
+<a href="http://127.0.0.1:14442/main/0/storage/emulated/0/Avtivity%205%206%20Links%26Buttons.html">Activity 5 - Links</a>
+<a href="http://127.0.0.1:14442/main/0/storage/emulated/0/Avtivity%205%206%20Links%26Buttons.html">Activity 6 - Buttons</a>
+<a href="http://127.0.0.1:14442/main/0/storage/emulated/0/Activity%207%20-%20List.html">Activity 7 - List</a>
+<a href="http://127.0.0.1:14442/main/0/storage/emulated/0/Activity%208%20-%20Table.html">Activity 8 - Table</a>
+<a href="http://127.0.0.1:14442/main/0/storage/emulated/0/Activity%209%20-%20Alignment.html">Activity 9 - Alignment</a>
+<a href="http://127.0.0.1:14442/main/0/storage/emulated/0/Act.%2010%20-%20Animation.html">Activity 10 - Animation</a>
+<a href="http://127.0.0.1:14442/main/0/storage/emulated/0/Act.10%20-%20Transition.html">Activity 10 - Transition</a>
+      <a href="#">Activity 11 - KALAKALAN</a>
+      <a href="#">Activity 12 - Scratch</a>
+      <a href="Performance.html">Performance Task</a>
+      <a href="#">Group Project - Instructional Website</a>
+    </div>
+  </li>
+
+  <li>
+    <a href="javascript:void(0)" onclick="loadContent('goodbye')">Term 3</a>
+  </li>
+
+  <li class="dropdown">
+    <a href="javascript:void(0)" class="dropbtn">About</a>
+    <div class="dropdown-content">
+      <a href="https://www.facebook.com/share/1E85Xc3jJj/">Facebook account</a>
+    </div>
+  </li>
+
+</ul>
+
+<!-- SIDEBAR AND MAIN CONTENT -->
+<div class="container">
+
+  <!-- SIDEBAR -->
+  <nav class="sidebar">
+    <ul>
+      <li><a onclick="loadContent('home')">Mission</a></li>
+      <li><a onclick="loadContent('info1')">Vision</a></li>
+      <li><a onclick="loadContent('info2')">Core Values</a></li>
+      <li><a onclick="loadContent('info3')">Philosophy</a></li>
+    </ul>
+  </nav>
+
+  <!-- MAIN CONTENT -->
+  <main id="content">
+    <h2>Welcome SDIHS!</h2>
+    <p>
+      Batang Santo likas na mabait, matalino, at aktibo!
+      <br><br>
+      School for talented students.
+      <br><br>
+      10 - Makiling
+    </p>
+  </main>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <p>&copy; SDIHS - Grade 10 - Makiling</p>
+  <p>&copy; Santino A. Gumpal</p>
+</footer>
+
+<!-- JAVASCRIPT -->
+<script>
+function loadContent(section) {
+
+  const content = document.getElementById('content');
+
+  if (section === 'home') {
+
+    content.innerHTML = `
+      <h2>School Profile</h2>
+      <h3>Mission</h3>
+      <p>
+        To protect and promote the right of every Filipino to quality,
+        equitable, culture-based, and complete basic education where:
+      </p>
+
+      <p>
+        Students learn in a child-friendly, gender-sensitive,
+        safe and motivating environment.
+      </p>
+
+      <p>
+        Teachers facilitate learning and constantly nurture every learner.
+      </p>
+
+      <p>
+        Administrators and staff, as stewards of the institution,ensure an enabling and supportive environment for effective learning to happen.
+      </p>
+
+      <p>
+        Family, community and other stakeholders are actively engaged
+        and share responsibility for developing lifelong learners.
+      </p>
+    `;
+
+  } else if (section === 'info1') {
+
+    content.innerHTML = `
+      <h2>Vision</h2>
+      <p>
+        We dream of Filipinos who passionately love their country
+        and whose values and competencies enable them to realize
+        their full potential and contribute meaningfully to building the nation. As a learner-centered public institution,the Department of Education continuously improves itself  to better service its stakeholders.<p>
+      </p>
+    `;
+
+  } else if (section === 'info2') {
+
+    content.innerHTML = `
+      <h2>Core Values</h2>
+      <p>Maka-Diyos</p>
+      <p>Maka-tao</p>
+      <p>Makakalikasan</p>
+      <p>Makabansa</p>
+    `;
+
+  } else if (section === 'info3') {
+
+    content.innerHTML = `
+      <h2>Philosophy</h2>
+      <p>
+        The philosophies shape the principles that guide teaching
+        and learning in the Philippines' education system.
+      </p>
+<p>Perennialism</p>      
+<p>Progressivism</p>      
+<p>Reconstructionism</p>      
+<p>Existentialism</p>      
+<p>Pragmatism</p>      
+<p>Rationalism</p>      
+<p>Utilitarianism</p>      
+<p>Empiricism</p></p>      
+    `;
+
+} else if (section === 'term1') {
+
+    content.innerHTML = `
+      <h2>Term 1 - Activities</h2>
+
+      <img src="rene.png"
+           alt="Term 1 Picture" class="term1-pic">
+
+      <img src="images.png"
+           alt="Term 1 Picture" class="term1-pic">
+
+      <p>
+        <strong>Santino Gumpal</strong>
+        - Grade 10 Makiling
+      </p>
+    `;
+
+  } else if (section === 'goodbye') {
+
+    content.innerHTML = `
+      <marquee scrollamount="3">
+        <h1>Goodbye</h1>
+      </marquee>
+    `;
+
+  }
+
+}
+</script>
+
+</body>
+</html>
